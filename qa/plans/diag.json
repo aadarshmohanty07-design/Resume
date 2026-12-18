@@ -1,0 +1,6 @@
+[
+  {"viewport":{"w":1440,"h":900}},
+  {"media":"reduce"},
+  {"goto":"http://127.0.0.1:8123/index.html","after":4000},
+  {"eval":"JSON.stringify({href:location.href, ready:document.readyState, keys:window.__lunar?Object.keys(window.__lunar):null, stage:!!document.getElementById('stageWrap')})","print":true}
+]

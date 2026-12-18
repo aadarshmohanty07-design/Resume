@@ -1,0 +1,6 @@
+# Local QA screenshots (regenerate with qa/_qa.mjs)
+.shots/
+
+# WorkBuddy local tooling / deployment marker
+.workbuddy/
+.wbapp_*.genie

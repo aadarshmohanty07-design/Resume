@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Aadarsh Mohanty — One Individual, Multiple Dimensions</title>
+<meta name="description" content="Aadarsh Mohanty — computer science undergraduate at SRM University-AP. Security, systems, ventures, music and writing. One individual across multiple dimensions." />
+<meta name="author" content="Aadarsh Mohanty" />
+<meta name="theme-color" content="#050505" />
+<meta property="og:title" content="Aadarsh Mohanty — One Individual, Multiple Dimensions" />
+<meta property="og:description" content="Security, systems, ventures, music and writing. A portfolio built as one continuous environment." />
+<meta property="og:type" content="website" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23050505'/%3E%3Cpath d='M16 6l7 20M16 6L9 26M12 19h8' stroke='%23c0c0c0' stroke-width='1.4' fill='none'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<a class="skip" href="#profile">Skip to content</a>
+
+<!-- ============ FIXED 3D STAGE ============ -->
+<div class="stage-wrap" id="stageWrap" aria-hidden="true">
+  <canvas id="stage"></canvas>
+  <div class="stage-veil"></div>
+  <div class="stage-grain"></div>
+</div>
+
+<!-- ============ CHROME ============ -->
+<header class="chrome" id="chrome">
+  <a class="chrome__brand" href="#origin" aria-label="Aadarsh Mohanty — back to start">
+    <span class="brandmark" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none">
+        <path d="M12 3.2 18.4 20.8M12 3.2 5.6 20.8M8.6 14.4h6.8" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/>
+      </svg>
+    </span>
+    <span class="chrome__name">Aadarsh Mohanty</span>
+  </a>
+
+  <div class="chrome__right">
+    <span class="chrome__status"><span class="pulse" aria-hidden="true"></span>Open to work</span>
+    <button class="chrome__menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="menuPanel">
+      <span class="chrome__menu-label">Index</span>
+      <span class="chrome__menu-bars" aria-hidden="true"><i></i><i></i></span>
+    </button>
+  </div>
+</header>
+
+<!-- chapter rail -->
+<nav class="rail" aria-label="Chapters">
+  <ol class="rail__list">
+    <li><a href="#origin" data-rail="origin"><span class="rail__num">00</span><span class="rail__label">Origin</span></a></li>
+    <li><a href="#profile" data-rail="profile"><span class="rail__num">01</span><span class="rail__label">Profile</span></a></li>
+    <li><a href="#systems" data-rail="systems"><span class="rail__num">02</span><span class="rail__label">Systems</span></a></li>
+    <li><a href="#ventures" data-rail="ventures"><span class="rail__num">03</span><span class="rail__label">Ventures</span></a></li>
+    <li><a href="#creative" data-rail="creative"><span class="rail__num">04</span><span class="rail__label">Creative</span></a></li>
+    <li><a href="#human" data-rail="human"><span class="rail__num">05</span><span class="rail__label">Human</span></a></li>
+    <li><a href="#contact" data-rail="contact"><span class="rail__num">06</span><span class="rail__label">Contact</span></a></li>
+  </ol>
+  <div class="rail__progress" aria-hidden="true"><i id="railFill"></i></div>
+</nav>
+
+<!-- mobile / overflow index -->
+<div class="menu" id="menuPanel" hidden>
+  <ol>
+    <li><a href="#origin"><span>00</span>Origin</a></li>
+    <li><a href="#profile"><span>01</span>Profile</a></li>
+    <li><a href="#systems"><span>02</span>Systems</a></li>
+    <li><a href="#ventures"><span>03</span>Ventures</a></li>
+    <li><a href="#creative"><span>04</span>Creative</a></li>
+    <li><a href="#human"><span>05</span>Human</a></li>
+    <li><a href="#contact"><span>06</span>Contact</a></li>
+  </ol>
+  <p class="menu__foot">aadarshmohanty07@gmail.com</p>
+</div>
+
+<main>
+
+<!-- ============================================================
+     00 — ORIGIN
+     ============================================================ -->
+<section class="hero" id="origin" aria-labelledby="hero-name">
+  <div class="hero__meta">
+    <span class="tag">Portfolio — MMXXVI</span>
+    <span class="tag tag--dim">India · IST +05:30</span>
+  </div>
+
+  <div class="hero__artifact" aria-hidden="true">
+    <div class="hero__halo"></div>
+  </div>
+
+  <div class="hero__foot">
+    <div class="hero__id">
+      <h1 class="hero__name" id="hero-name">
+        <span class="hero__line">Aadarsh</span>
+        <span class="hero__line hero__line--2">Mohanty</span>
+      </h1>
+      <p class="hero__role">Computer science undergraduate · SRM University-AP</p>
+    </div>
+
+    <div class="hero__thesis">
+      <p>One individual.<br />Multiple dimensions.<br />One connected universe.</p>
+      <div class="hero__chips" aria-label="Dimensions">
+        <span>Security</span><span>Systems</span><span>Ventures</span><span>Music</span><span>Writing</span>
+      </div>
+    </div>
+  </div>
+
+  <a class="hero__cue" href="#profile">
+    <span class="hero__cue-label">Scroll to enter</span>
+    <span class="hero__cue-line" aria-hidden="true"><i></i></span>
+  </a>
+</section>
+
+<!-- ============================================================
+     01 — PROFILE
+     ============================================================ -->
+<section class="chapter" id="profile" aria-labelledby="profile-title">
+  <div class="wrap">
+    <header class="chead" data-reveal>
+      <div class="chead__top">
+        <span class="chead__num">01</span>
+        <span class="chead__label">Profile</span>
+        <span class="chead__rule" aria-hidden="true"></span>
+      </div>
+      <h2 class="chead__title" id="profile-title">The <em>dossier</em></h2>
+    </header>
+
+    <div class="profile">
+      <div class="profile__lead" data-reveal>
+        <p class="lede">
+          I study computer science at SRM University-AP and spend most of my time
+          on the parts of computing that break quietly — security, networks,
+          systems that have to keep working when conditions turn bad.
+        </p>
+        <p>
+          I also build ventures on paper, write fiction, compose music, and train
+          in four martial arts. None of that is a side project. It is the same
+          discipline pointed at different problems.
+        </p>
+      </div>
+
+      <dl class="facts" data-reveal>
+        <div class="facts__row"><dt>Degree</dt><dd>B.Tech, Computer Science &amp; Engineering</dd></div>
+        <div class="facts__row"><dt>Institution</dt><dd>SRM University-AP</dd></div>
+        <div class="facts__row"><dt>Expected</dt><dd>2029</dd></div>
+        <div class="facts__row"><dt>Direction</dt><dd>Cybersecurity · systems · software</dd></div>
+        <div class="facts__row"><dt>Base</dt><dd>Andhra Pradesh, India</dd></div>
+      </dl>
+    </div>
+
+    <div class="profile__grid">
+      <section class="block" data-reveal aria-labelledby="edu-title">
+        <h3 class="block__title" id="edu-title">Education</h3>
+        <div class="entry">
+          <div class="entry__main">
+            <h4>B.Tech — Computer Science and Engineering (Core)</h4>
+            <p class="entry__sub">SRM University-AP · Undergraduate · Expected 2029</p>
+          </div>
+          <p class="entry__note">
+            Coursework across data structures and algorithms, database systems,
+            operating systems, computer networks and digital electronics.
+          </p>
+        </div>
+      </section>
+
+      <section class="block" data-reveal aria-labelledby="comm-title">
+        <h3 class="block__title" id="comm-title">Communities</h3>
+        <ul class="roster">
+          <li>
+            <span class="roster__name">Google Developer Groups on Campus</span>
+            <span class="roster__role">Member · workshop design</span>
+          </li>
+          <li>
+            <span class="roster__name">ACM SRM AP</span>
+            <span class="roster__role">Member</span>
+          </li>
+          <li>
+            <span class="roster__name">FOSS SRMAP</span>
+            <span class="roster__role">Member · open source</span>
+          </li>
+          <li>
+            <span class="roster__name">University Sports Council</span>
+            <span class="roster__role">Member</span>
+          </li>
+          <li>
+            <span class="roster__name">SRM AP Karate Club</span>
+            <span class="roster__role roster__role--hi">Convenor</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="block" data-reveal aria-labelledby="work-title">
+        <h3 class="block__title" id="work-title">Initiatives</h3>
+        <ul class="initiatives">
+          <li>
+            <h4>CyberNova</h4>
+            <p>Organising and running a campus cybersecurity event.</p>
+          </li>
+          <li>
+            <h4>ROCS</h4>
+            <p>Event organisation and on-ground management.</p>
+          </li>
+          <li>
+            <h4>Stranger Strings</h4>
+            <p>Music-led campus event, organisation and production.</p>
+          </li>
+          <li>
+            <h4>INFINITUS FEST 2026</h4>
+            <p>University festival — participation in organising and operations.</p>
+          </li>
+          <li>
+            <h4>Village school outreach</h4>
+            <p>A cybersecurity awareness session delivered at a village school.</p>
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="cta-row" data-reveal>
+      <a class="btn btn--line" href="https://github.com/aadarshmohanty07-design/Resume" target="_blank" rel="noopener">
+        View résumé <span class="btn__arrow" aria-hidden="true">↗</span>
+      </a>
+      <p class="cta-row__note">Verified: degree, communities and events above are current as of 2026.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     02 — SYSTEMS
+     ============================================================ -->
+<section class="chapter chapter--systems" id="systems" aria-labelledby="systems-title">
+  <div class="wrap">
+    <header class="chead" data-reveal>
+      <div class="chead__top">
+        <span class="chead__num">02</span>
+        <span class="chead__label">Systems</span>
+        <span class="chead__rule" aria-hidden="true"></span>
+      </div>
+      <h2 class="chead__title" id="systems-title">The technical <em>universe</em></h2>
+      <p class="chead__sub">
+        Cybersecurity is the direction. Everything else here is in service of it —
+        the networking, the systems work, the cryptography, the code that has to
+        survive contact with an adversary.
+      </p>
+    </header>
+
+    <div class="caps" data-reveal>
+      <div class="caps__col">
+        <h3 class="caps__title">Languages</h3>
+        <ul class="tags">
+          <li>Python</li><li>C</li><li>C++</li><li>Java</li><li>JavaScript</li><li>SQL</li>
+        </ul>
+      </div>
+      <div class="caps__col">
+        <h3 class="caps__title">Web &amp; data</h3>
+        <ul class="tags">
+          <li>HTML</li><li>CSS</li><li>MySQL</li><li>NoSQL</li><li>REST</li><li>IndexedDB</li>
+        </ul>
+      </div>
+      <div class="caps__col">
+        <h3 class="caps__title">Systems &amp; security</h3>
+        <ul class="tags">
+          <li>Linux</li><li>Networking</li><li>Applied cryptography</li><li>Threat modelling</li><li>CMake</li><li>Git</li>
+        </ul>
+      </div>
+      <div class="caps__col">
+        <h3 class="caps__title">In progress</h3>
+        <ul class="tags tags--dim">
+          <li>AI / ML</li><li>LLMs</li><li>Cloud</li><li>IoT</li><li>Embedded</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="honesty" data-reveal>
+      <span class="honesty__mark" aria-hidden="true">*</span>
+      The groups above are deliberately split. The last column is what I am actively
+      learning — I am not going to list it as expertise I do not have.
+    </p>
+
+    <!-- PROJECTS -->
+    <div class="projects" id="projects">
+      <div class="projects__head" data-reveal>
+        <h3 class="projects__title">Selected work</h3>
+        <p class="projects__hint">Four builds. Open any one for the full case study.</p>
+      </div>
+
+      <article class="proj" data-reveal>
+        <h4 class="sr-only">Jargonet</h4>
+        <button class="proj__head" type="button" aria-expanded="false" aria-controls="panel-jargonet" id="btn-jargonet">
+          <span class="proj__idx">01</span>
+          <span class="proj__name">Jargonet</span>
+          <span class="proj__cat">Peer-to-peer · applied cryptography</span>
+          <span class="proj__state">Public alpha</span>
+          <span class="proj__sign" aria-hidden="true"></span>
+        </button>
+        <div class="proj__panel" id="panel-jargonet" role="region" aria-labelledby="btn-jargonet" inert>
+          <div class="proj__inner">
+            <div class="proj__body">
+              <p class="proj__pitch">
+                Private, accountless chat where your public key is your identity.
+                No sign-up, no email, no server-held account.
+              </p>
+              <dl class="fields">
+                <div><dt>Motivation</dt><dd>Every “private” messenger asks you to hand an identity to a server before it will talk to you. That is the part worth removing.</dd></div>
+                <div><dt>Concept</dt><dd>A protocol where identity is an X25519 key pair, discovery is optional and zero-knowledge, and relays only ever see encrypted layers.</dd></div>
+                <div><dt>Contribution</dt><dd>Solo build — protocol design, crypto integration, LAN demo binary, threat model, CI.</dd></div>
+                <div><dt>Process</dt><dd>Identity and key storage → zero-knowledge rendezvous → STUN and UDP hole punching → ephemeral-DH sessions → layered onion routing.</dd></div>
+                <div><dt>Outcome</dt><dd>Working implementation with unit and integration tests, a standalone single-binary LAN demo, a documented threat model and an MIT licence. Explicitly unaudited — the docs say so.</dd></div>
+              </dl>
+              <ul class="tags tags--sm">
+                <li>C++20</li><li>libsodium</li><li>X25519</li><li>Argon2id</li><li>UDP / STUN</li><li>CMake</li><li>GitHub Actions</li>
+              </ul>
+              <div class="proj__links">
+                <a href="https://github.com/aadarshmohanty07-design/Jargonet" target="_blank" rel="noopener">Source ↗</a>
+                <a href="https://github.com/aadarshmohanty07-design/Jargonet/blob/main/docs/SECURITY.md" target="_blank" rel="noopener">Threat model ↗</a>
+              </div>
+            </div>
+            <figure class="proj__figure">
+              <img src="assets/img/jargonet-arch.svg" alt="Diagram of an onion-routed message: Alice sends three sealed layers through relays R1 and R2 to Bob, each relay removing one layer." loading="lazy" />
+              <figcaption>Each relay peels one layer and learns only its neighbours.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <article class="proj" data-reveal>
+        <h4 class="sr-only">AegisDAO IntentLock</h4>
+        <button class="proj__head" type="button" aria-expanded="false" aria-controls="panel-aegis" id="btn-aegis">
+          <span class="proj__idx">02</span>
+          <span class="proj__name">AegisDAO <span class="proj__name-thin">IntentLock</span></span>
+          <span class="proj__cat">Governance security · Solidity</span>
+          <span class="proj__state">Hackathon build</span>
+          <span class="proj__sign" aria-hidden="true"></span>
+        </button>
+        <div class="proj__panel" id="panel-aegis" role="region" aria-labelledby="btn-aegis" inert>
+          <div class="proj__inner">
+            <div class="proj__body">
+              <p class="proj__pitch">
+                DAOs do not get hacked at the vote. They get hacked at the reading.
+              </p>
+              <dl class="fields">
+                <div><dt>Motivation</dt><dd>Governors bind a vote to exact calldata. They never bind the proposal description, the evidence behind it, or the code identity at execution time.</dd></div>
+                <div><dt>Concept</dt><dd>Fold <code>evidenceRoot</code> and <code>disclosureHash</code> into the same struct the vote signs. The executor then refuses anything outside that commitment — including code swapped in at an approved address after approval.</dd></div>
+                <div><dt>Contribution</dt><dd>Contracts, red-team arena scenarios, sentinel checks and the decision console.</dd></div>
+                <div><dt>Process</dt><dd>Commitment design → six contracts → arena scenarios 0–10 → bytecode scanning sentinel → editorial console reading live chain state.</dd></div>
+                <div><dt>Outcome</dt><dd>Six contracts including IntentGovernor and IntentLockExecutor; console at 57/57 tests with clean typecheck, lint and production build. Built for CODE_TANTRAFEST.</dd></div>
+              </dl>
+              <ul class="tags tags--sm">
+                <li>Solidity</li><li>Hardhat</li><li>TypeScript</li><li>Next.js</li><li>OpenZeppelin</li>
+              </ul>
+              <div class="proj__links">
+                <a href="https://github.com/aadarshmohanty07-design/CODE_TANTRAFEST" target="_blank" rel="noopener">Source ↗</a>
+                <a href="https://github.com/aadarshmohanty07-design/CODE_TANTRAFEST/blob/main/aegisdao_intentlock_final_blueprint_v2.md" target="_blank" rel="noopener">Blueprint ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="proj" data-reveal>
+        <h4 class="sr-only">Invisible Worker</h4>
+        <button class="proj__head" type="button" aria-expanded="false" aria-controls="panel-worker" id="btn-worker">
+          <span class="proj__idx">03</span>
+          <span class="proj__name">Invisible Worker</span>
+          <span class="proj__cat">Offline-first product · probabilistic modelling</span>
+          <span class="proj__state">Prototype</span>
+          <span class="proj__sign" aria-hidden="true"></span>
+        </button>
+        <div class="proj__panel" id="panel-worker" role="region" aria-labelledby="btn-worker" inert>
+          <div class="proj__inner">
+            <div class="proj__body">
+              <p class="proj__pitch">
+                Real profit, not just cash in hand.
+              </p>
+              <dl class="fields">
+                <div><dt>Motivation</dt><dd>A street vendor can take ₹2,400 in a day and still end up with less — stock spoils, plates go missing, a customer pays tomorrow. A khata records what was said. It does not check it.</dd></div>
+                <div><dt>Concept</dt><dd>Fuse the notes a vendor already makes into one daily figure with a range and a confidence — “₹1,200, give or take ₹177, 93% sure” — and open every number back to the evidence behind it.</dd></div>
+                <div><dt>Contribution</dt><dd>Full build — offline PWA, fusion engine, sync simulation, contract tests.</dd></div>
+                <div><dt>Process</dt><dd>Evidence model → Monte Carlo and Dirichlet fusion → disagreement widens the range and flags the record → three-device CRDT sync → contract tests.</dd></div>
+                <div><dt>Outcome</dt><dd>Runs entirely on the phone with no internet. A phone with a wrong date cannot reorder history. Assistant available in English, Hindi, Odia and Tamil. Built for CASCADE ’26.</dd></div>
+              </dl>
+              <ul class="tags tags--sm">
+                <li>FastAPI</li><li>Python</li><li>IndexedDB</li><li>PWA</li><li>SQLite</li><li>CRDT</li>
+              </ul>
+              <div class="proj__links">
+                <a href="https://github.com/aadarshmohanty07-design/invisible-worker" target="_blank" rel="noopener">Source ↗</a>
+              </div>
+            </div>
+            <figure class="proj__figure proj__figure--phone">
+              <img src="assets/img/iw-today.png" alt="The Invisible Worker app showing a daily figure of ₹1,200 give or take ₹177 at 93 percent confidence, with a stock check below." loading="lazy" />
+              <figcaption>The daily figure, its range, and the confidence behind it.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <article class="proj" data-reveal>
+        <h4 class="sr-only">Jviz</h4>
+        <button class="proj__head" type="button" aria-expanded="false" aria-controls="panel-jviz" id="btn-jviz">
+          <span class="proj__idx">04</span>
+          <span class="proj__name">Jviz</span>
+          <span class="proj__cat">Developer tooling · teaching</span>
+          <span class="proj__state">Live</span>
+          <span class="proj__sign" aria-hidden="true"></span>
+        </button>
+        <div class="proj__panel" id="panel-jviz" role="region" aria-labelledby="btn-jviz" inert>
+          <div class="proj__inner">
+            <div class="proj__body">
+              <p class="proj__pitch">
+                Algorithms are taught as code. Understanding lives in the state changes
+                between the lines.
+              </p>
+              <dl class="fields">
+                <div><dt>Motivation</dt><dd>You can read a quicksort implementation ten times and still not see the partition happening. The gap is visual, not conceptual.</dd></div>
+                <div><dt>Concept</dt><dd>A native Java engine actually runs each algorithm and emits a structured trace. The browser replays that trace on a canvas with a scrubbable timeline.</dd></div>
+                <div><dt>Contribution</dt><dd>Execution engine, trace format, canvas player, concept content and the published build.</dd></div>
+                <div><dt>Process</dt><dd>Instrument each algorithm → serialise events → replay on canvas → add pan, zoom, animated insert/delete and draggable pointers → ship concept pages.</dd></div>
+                <div><dt>Outcome</dt><dd>Eleven algorithms traced end to end, a playground with persistent state and a command console, published live on GitHub Pages.</dd></div>
+              </dl>
+              <ul class="tags tags--sm">
+                <li>Java</li><li>Gson</li><li>JavaScript</li><li>Canvas API</li><li>SVG</li><li>GitHub Pages</li>
+              </ul>
+              <div class="proj__links">
+                <a href="https://aadarshmohanty07-design.github.io/Jviz/" target="_blank" rel="noopener">Live demo ↗</a>
+                <a href="https://github.com/aadarshmohanty07-design/Jviz" target="_blank" rel="noopener">Source ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="cta-row" data-reveal>
+      <a class="btn btn--line" href="https://github.com/aadarshmohanty07-design?tab=repositories" target="_blank" rel="noopener">
+        All repositories <span class="btn__arrow" aria-hidden="true">↗</span>
+      </a>
+      <p class="cta-row__note">
+        Currently working toward open-source contribution and Google Summer of Code.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     03 — VENTURES
+     ============================================================ -->
+<section class="chapter chapter--ventures" id="ventures" aria-labelledby="ventures-title">
+  <div class="wrap">
+    <header class="chead" data-reveal>
+      <div class="chead__top">
+        <span class="chead__num">03</span>
+        <span class="chead__label">Ventures</span>
+        <span class="chead__rule" aria-hidden="true"></span>
+      </div>
+      <h2 class="chead__title" id="ventures-title">Titanvale <em>Corporation</em></h2>
+      <p class="chead__sub">
+        A long-term vision for a family of companies across eleven industries.
+        These are concepts and plans under development — not eleven operating
+        businesses. The distinction matters, so it is marked on every entry.
+      </p>
+    </header>
+
+    <div class="venture-hero" data-reveal>
+      <div class="venture-hero__mark" aria-hidden="true">
+        <span>T</span>
+      </div>
+      <div class="venture-hero__body">
+        <p class="venture-hero__lede">
+          One group, built deliberately, across industries that a single lifetime
+          could plausibly touch: mobility, health, robotics, software, hospitality,
+          publishing, education.
+        </p>
+        <p class="venture-hero__note">
+          <span class="status status--dev">In development</span>
+          The corporation is a vision. VOLTURA is the venture with actual engineering
+          thinking behind it. Everything else is a defined intention with a name.
+        </p>
+      </div>
+    </div>
+
+    <ol class="ventures" data-reveal>
+      <li class="vent"><span class="vent__num">01</span><span class="vent__name">VOLTURA</span><span class="vent__field">Automobile &amp; electric mobility</span><span class="status status--dev">In development</span></li>
+      <li class="vent"><span class="vent__num">02</span><span class="vent__name">INTRAVISION</span><span class="vent__field">Investment</span><span class="status">Concept</span></li>
+      <li class="vent"><span class="vent__num">03</span><span class="vent__name">LUMINA</span><span class="vent__field">Healthcare</span><span class="status">Concept</span></li>
+      <li class="vent"><span class="vent__num">04</span><span class="vent__name">AURION</span><span class="vent__field">Robotics</span><span class="status">Concept</span></li>
+      <li class="vent"><span class="vent__num">05</span><span class="vent__name">SEOTRON</span><span class="vent__field">Software &amp; technology</span><span class="status">Concept</span></li>
+      <li class="vent"><span class="vent__num">06</span><span class="vent__name">MERIDIAN</span><span class="vent__field">Hotels &amp; resorts</span><span class="status">Concept</span></li>
+      <li class="vent"><span class="vent__num">07</span><span class="vent__name">AYETEEφ STUDIOS</span><span class="vent__field">Creative &amp; entertainment</span><span class="status">Concept</span></li>
+      <li class="vent"><span class="vent__num">08</span><span class="vent__name">WHITECANVAS</span><span class="vent__field">Publishing</span><span class="status">Concept</span></li>
+      <li class="vent"><span class="vent__num">09</span><span class="vent__name">NEXUS</span><span class="vent__field">Innovation</span><span class="status">Concept</span></li>
+      <li class="vent"><span class="vent__num">10</span><span class="vent__name">LOOM THEORY</span><span class="vent__field">Fashion</span><span class="status">Concept</span></li>
+      <li class="vent"><span class="vent__num">11</span><span class="vent__name">OLYMPUS</span><span class="vent__field">Education, schools &amp; universities</span><span class="status">Concept</span></li>
+    </ol>
+
+    <div class="voltura" data-reveal>
+      <div class="voltura__head">
+        <div>
+          <span class="tag tag--dim">Venture 01 — detailed</span>
+          <h3 class="voltura__title">VOLTURA</h3>
+          <p class="voltura__sub">Electric mobility, made accessible rather than aspirational.</p>
+        </div>
+        <span class="status status--dev">Concept engineering</span>
+      </div>
+
+      <p class="voltura__intro">
+        The idea is simple to state and hard to build: reduce dependence on fossil
+        fuels without pricing electric mobility into a luxury bracket. The vehicle
+        concept below is an engineering direction, not a validated product.
+      </p>
+
+      <div class="voltura__grid">
+        <div class="spec">
+          <span class="spec__k">Architecture</span>
+          <p class="spec__v">Rear-wheel drive</p>
+          <p class="spec__d">A layout chosen for traction and packaging rather than convention.</p>
+        </div>
+        <div class="spec">
+          <span class="spec__k">Energy</span>
+          <p class="spec__v">Dual-battery arrangement</p>
+          <p class="spec__d">Two packs rather than one, to allow switching and staged discharge.</p>
+        </div>
+        <div class="spec">
+          <span class="spec__k">Management</span>
+          <p class="spec__v">LoSTRO</p>
+          <p class="spec__d">An intelligent battery management and switching concept — the part that makes a dual-pack layout worth having.</p>
+        </div>
+        <div class="spec">
+          <span class="spec__k">Recovery</span>
+          <p class="spec__v">Regeneration</p>
+          <p class="spec__d">Energy management that recovers what the drivetrain would otherwise waste.</p>
+        </div>
+        <div class="spec">
+          <span class="spec__k">Auxiliary</span>
+          <p class="spec__v">Solar assistance</p>
+          <p class="spec__d">Solar support for selected auxiliary systems — not a claim of solar propulsion.</p>
+        </div>
+        <div class="spec spec--note">
+          <span class="spec__k">Status</span>
+          <p class="spec__v">Unbuilt</p>
+          <p class="spec__d">No prototype, no validation data, no commercial claims. This is an engineering vision with named subsystems.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     04 — CREATIVE
+     ============================================================ -->
+<section class="chapter chapter--creative" id="creative" aria-labelledby="creative-title">
+  <div class="wrap">
+    <header class="chead" data-reveal>
+      <div class="chead__top">
+        <span class="chead__num">04</span>
+        <span class="chead__label">Creative</span>
+        <span class="chead__rule" aria-hidden="true"></span>
+      </div>
+      <h2 class="chead__title" id="creative-title">The <em>other</em> half</h2>
+      <p class="chead__sub">
+        Music, fiction, film and design. This is not a hobby section bolted onto a
+        technical portfolio — it is roughly half of how I spend my attention.
+      </p>
+    </header>
+
+    <!-- AYETEE -->
+    <div class="ayetee" data-reveal>
+      <div class="ayetee__head">
+        <div class="ayetee__mark" aria-hidden="true">A<span>φ</span>T</div>
+        <div class="ayetee__intro">
+          <span class="tag tag--dim">Music project</span>
+          <h3 class="ayetee__title">AYETEEφ</h3>
+          <p>
+            A music identity built on the initials A and T, with phi folded into the
+            name. Voice, songwriting, composition and arrangement — written under the
+            creative alias <em>Amethyst</em>.
+          </p>
+        </div>
+      </div>
+
+      <div class="ayetee__stats">
+        <div class="stat">
+          <span class="stat__n">120</span>
+          <span class="stat__l">songs written and composed</span>
+        </div>
+        <div class="stat">
+          <span class="stat__n">8</span>
+          <span class="stat__l">months, roughly</span>
+        </div>
+        <div class="stat">
+          <span class="stat__n">5</span>
+          <span class="stat__l">disciplines: vocals, writing, composition, arrangement, instrumentation</span>
+        </div>
+      </div>
+
+      <div class="ayetee__foot">
+        <p class="ayetee__note">
+          <span class="status">Unreleased</span>
+          Nothing is published yet. There are no streaming links because there are no
+          releases — only the catalogue and the work behind it.
+        </p>
+        <div class="catalogue" aria-hidden="true" id="catalogue"></div>
+      </div>
+    </div>
+
+    <!-- UNIVERSES -->
+    <div class="universes" data-reveal>
+      <h3 class="universes__title">Fictional universes</h3>
+      <p class="universes__sub">Three worlds in development. None published.</p>
+
+      <div class="universe-grid">
+        <article class="universe">
+          <span class="universe__kind">Manga-style · dark fantasy / action</span>
+          <h4 class="universe__name">THE VOID</h4>
+          <p class="universe__desc">
+            A mythology built around absence — what fills the space where something
+            should be. Characters caught between a broken order and the thing that
+            broke it.
+          </p>
+          <dl class="universe__cast">
+            <div><dt>Characters</dt><dd>Renji Kurogane · Yuna</dd></div>
+            <div><dt>Mythology</dt><dd>Anantheos · Xoroz · Queen Kragen · the Dominion</dd></div>
+            <div><dt>Form</dt><dd>Long-form illustrated narrative</dd></div>
+          </dl>
+          <span class="status">In development</span>
+        </article>
+
+        <article class="universe">
+          <span class="universe__kind">Prose · political fantasy</span>
+          <h4 class="universe__name">SAMRAJYA</h4>
+          <p class="universe__desc">
+            A separate world about power that believes it is legitimate. Four figures
+            holding incompatible claims to the same authority.
+          </p>
+          <dl class="universe__cast">
+            <div><dt>Characters</dt><dd>Vardha · Riteshna · Acharya · Ridvansh</dd></div>
+            <div><dt>Form</dt><dd>Novel</dd></div>
+          </dl>
+          <span class="status">In development</span>
+        </article>
+
+        <article class="universe">
+          <span class="universe__kind">Film · story concept</span>
+          <h4 class="universe__name">SIN</h4>
+          <p class="universe__desc">
+            A film concept rather than a universe — a single narrative idea being
+            developed toward a screenplay.
+          </p>
+          <dl class="universe__cast">
+            <div><dt>Form</dt><dd>Feature concept</dd></div>
+            <div><dt>Stage</dt><dd>Concept</dd></div>
+          </dl>
+          <span class="status status--early">Concept</span>
+        </article>
+      </div>
+    </div>
+
+    <!-- FILM + DESIGN -->
+    <div class="creative-split" data-reveal>
+      <article class="creative-card">
+        <span class="tag tag--dim">Film · direction</span>
+        <h3 class="creative-card__title">A musical short, in progress</h3>
+        <p>
+          A college-based musical short film built around the song
+          <em>“Ishq Wala Love”</em> — a coming-of-age romance told through montage,
+          ending on something quiet and reflective rather than a resolution.
+        </p>
+        <dl class="mini-fields">
+          <div><dt>Role</dt><dd>Direction, script, edit, visual composition</dd></div>
+          <div><dt>Form</dt><dd>Short film · montage-led</dd></div>
+          <div><dt>Music</dt><dd>Existing track — not original composition</dd></div>
+        </dl>
+        <span class="status">In development</span>
+      </article>
+
+      <article class="creative-card">
+        <span class="tag tag--dim">Design · creative direction</span>
+        <h3 class="creative-card__title">Identity as a discipline</h3>
+        <p>
+          Visual identity, branding, typography and art direction. This site is part
+          of that practice — the insignia, the type system and the environment are
+          designed, not assembled from a template.
+        </p>
+        <dl class="mini-fields">
+          <div><dt>Scope</dt><dd>Brand marks, layout systems, art direction</dd></div>
+          <div><dt>Applied</dt><dd>AYETEEφ identity · Titanvale marks · this portfolio</dd></div>
+        </dl>
+        <span class="status status--ongoing">Ongoing</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     05 — HUMAN
+     ============================================================ -->
+<section class="chapter chapter--human" id="human" aria-labelledby="human-title">
+  <div class="wrap">
+    <header class="chead chead--center" data-reveal>
+      <div class="chead__top chead__top--center">
+        <span class="chead__num">05</span>
+        <span class="chead__label">Human</span>
+      </div>
+      <h2 class="chead__title" id="human-title">Behind the <em>work</em></h2>
+    </header>
+
+    <p class="human__statement" data-reveal>
+      I would rather be the person people can rely on than the person who is
+      impressive from a distance.
+    </p>
+
+    <div class="human__grid">
+      <div class="human__col" data-reveal>
+        <h3 class="block__title">Martial arts</h3>
+        <p class="human__body">
+          Seven years of training across Karate, Taekwondo, Jujutsu and Muay Thai,
+          with black-belt qualifications across the disciplines. I have competed at
+          national level, including an East Asian Martial Arts Championship national
+          title.
+        </p>
+        <p class="human__body">
+          I currently serve as Convenor of the SRM AP Karate Club — which is less
+          about rank and more about making sure a room of people trains consistently
+          and safely.
+        </p>
+        <ul class="tags tags--sm">
+          <li>Karate</li><li>Taekwondo</li><li>Jujutsu</li><li>Muay Thai</li>
+        </ul>
+      </div>
+
+      <div class="human__col" data-reveal>
+        <h3 class="block__title">What I actually care about</h3>
+        <ul class="values">
+          <li><span>Growth</span> — being measurably better than last year.</li>
+          <li><span>Loyalty</span> — the people who were there before it was useful.</li>
+          <li><span>Dependability</span> — doing what I said, without being chased.</li>
+          <li><span>Protection</span> — using what I know to keep people safe.</li>
+          <li><span>Family</span> — the reason any of the rest of it matters.</li>
+          <li><span>Craft</span> — making things properly, even when nobody checks.</li>
+          <li><span>Learning</span> — staying a beginner on purpose.</li>
+          <li><span>Impact</span> — leaving something better than I found it.</li>
+        </ul>
+      </div>
+    </div>
+
+    <blockquote class="philosophy" data-reveal>
+      <p>
+        A person is not a job title. I train, I write, I build, I compete, I compose.
+        None of it is a side quest — it is the same discipline pointed at different
+        problems. The through-line is simple: make things that hold up, and be
+        someone people can rely on.
+      </p>
+    </blockquote>
+  </div>
+</section>
+
+<!-- ============================================================
+     06 — CONTACT
+     ============================================================ -->
+<section class="chapter chapter--contact" id="contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <header class="chead chead--center" data-reveal>
+      <div class="chead__top chead__top--center">
+        <span class="chead__num">06</span>
+        <span class="chead__label">Contact</span>
+      </div>
+    </header>
+
+    <h2 class="contact__title" id="contact-title" data-reveal>
+      Open across<br /><em>every dimension.</em>
+    </h2>
+
+    <p class="contact__sub" data-reveal>
+      Technical collaboration, open source, research, creative work, ventures, or a
+      role worth moving for — it all arrives in the same inbox.
+    </p>
+
+    <div class="contact__actions" data-reveal>
+      <a class="contact__mail" href="mailto:aadarshmohanty07@gmail.com">
+        <span class="contact__mail-label">Email</span>
+        <span class="contact__mail-addr">aadarshmohanty07@gmail.com</span>
+        <span class="contact__mail-arrow" aria-hidden="true">↗</span>
+      </a>
+      <button class="btn btn--line btn--copy" id="copyBtn" type="button" data-email="aadarshmohanty07@gmail.com">
+        <span>Copy address</span>
+      </button>
+    </div>
+
+    <div class="contact__links" data-reveal>
+      <a href="https://github.com/aadarshmohanty07-design" target="_blank" rel="noopener">
+        <span class="contact__link-k">GitHub</span>
+        <span class="contact__link-v">aadarshmohanty07-design</span>
+        <span class="contact__link-a" aria-hidden="true">↗</span>
+      </a>
+      <a href="https://www.linkedin.com/in/aadarsh-mohanty" target="_blank" rel="noopener">
+        <span class="contact__link-k">LinkedIn</span>
+        <span class="contact__link-v">Aadarsh Mohanty</span>
+        <span class="contact__link-a" aria-hidden="true">↗</span>
+      </a>
+      <a href="https://github.com/aadarshmohanty07-design/Resume" target="_blank" rel="noopener">
+        <span class="contact__link-k">Résumé</span>
+        <span class="contact__link-v">Repository</span>
+        <span class="contact__link-a" aria-hidden="true">↗</span>
+      </a>
+    </div>
+
+    <ul class="open-to" data-reveal>
+      <li>Technical collaboration</li>
+      <li>Open source</li>
+      <li>Research</li>
+      <li>Creative collaboration</li>
+      <li>Entrepreneurship</li>
+      <li>Professional roles</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__inner">
+    <span class="foot__mark">Aadarsh Mohanty</span>
+    <span class="foot__meta">MMXXVI · India</span>
+    <span class="foot__meta foot__meta--dim">Designed and built from scratch. No template.</span>
+    <a class="foot__top" href="#origin">Back to origin ↑</a>
+  </div>
+</footer>
+
+<noscript>
+  <div class="noscript">
+    The 3D insignia needs JavaScript. Everything below it — profile, projects,
+    ventures, writing and contact — is plain HTML and works without it.
+  </div>
+</noscript>
+
+<script type="module" src="assets/js/app.js"></script>
+</body>
+</html>
